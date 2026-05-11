@@ -1,2 +1,17 @@
-# AI-Study-Assistant
-AI Study Assistant is a simple Python-based quiz application that helps students practice MCQ questions interactively. The program asks questions, checks answers, calculates scores, and provides instant feedback based on performance. 
+# AI Study Assistant
+
+A simple Python-based study assistant for students.
+
+## Features
+- MCQ Quiz
+- Score Calculation
+- Instant Feedback
+- Beginner Friendly
+
+## Technologies Used
+- Python
+
+## Run Project
+
+```bash
+python main.py
