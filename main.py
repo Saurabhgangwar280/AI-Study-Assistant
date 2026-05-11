@@ -66,10 +66,10 @@ for q in questions:
     user_answer = input("Enter your answer (A/B/C/D): ").upper()
 
     if user_answer == q["answer"]:
-        print("✅ Correct!")
+        print(" Correct!")
         score += 1
     else:
-        print("❌ Wrong!")
+        print(" Wrong!")
         print("Correct Answer:", q["answer"])
 
 print("\n===================================")
@@ -83,8 +83,8 @@ percentage = (score / len(questions)) * 100
 print("Percentage:", percentage, "%")
 
 if percentage >= 80:
-    print("🔥 Excellent Work!")
+    print(" Excellent Work!")
 elif percentage >= 50:
-    print("👍 Good Job!")
+    print(" Good Job!")
 else:
-    print("📘 Keep Practicing!")
+    print(" Keep Practicing!")
